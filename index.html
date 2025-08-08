@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Demo Bank Withdrawal</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f2f6fa;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .withdrawal-form {
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+      width: 350px;
+    }
+
+    .withdrawal-form h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .withdrawal-form label {
+      font-weight: bold;
+      display: block;
+      margin-top: 15px;
+    }
+
+    .withdrawal-form input[type="text"],
+    .withdrawal-form input[type="number"],
+    .withdrawal-form input[type="password"] {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+
+    .withdrawal-form button {
+      margin-top: 20px;
+      width: 100%;
+      padding: 12px;
+      background-color: #0047ab;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: not-allowed;
+    }
+
+    .note {
+      font-size: 12px;
+      text-align: center;
+      color: gray;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+<body>
+  <div class="withdrawal-form">
+    <h2>Withdraw Funds</h2>
+    <form>
+      <label for="accountName">Account Holder Name</label>
+      <input type="text" id="accountName" placeholder="John Doe" required>
+
+      <label for="accountNumber">Account Number</label>
+      <input type="text" id="accountNumber" placeholder="XXXX-XXXX-XXXX" required>
+
+      <label for="bankName">Bank Name</label>
+      <input type="text" id="bankName" placeholder="Bank of Example" required>
+
+      <label for="withdrawAmount">Withdrawal Amount ($)</label>
+      <input type="number" id="withdrawAmount" placeholder="1000.00" required>
+
+      <label for="password">Transaction PIN</label>
+      <input type="password" id="password" placeholder="****" required>
+
+      <button type="submit" disabled>Submit Request</button>
+      <div class="note">* This is a demo. No real transaction will occur.</div>
+    </form>
+  </div>
+</body>
+</html>
